@@ -1,0 +1,63 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  color: #b84dff;
+}
+
+button {
+  background: black;
+  border: 2px solid #b84dff;
+  color: #b84dff;
+  padding: 10px;
+  margin: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #b84dff;
+}
+
+button:hover {
+  background: #b84dff;
+  color: black;
+}
+
+#dropZone {
+  border: 2px dashed #b84dff;
+  margin: 10px auto;
+  padding: 20px;
+  width: 80%;
+  cursor: pointer;
+  color: #b84dff;
+}
+
+#dropZone.dragover {
+  background: rgba(184, 77, 255, 0.2);
+}
+
+#console {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #555;
+  height: 150px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.progress-bar {
+  width: 80%;
+  height: 20px;
+  background: #222;
+  margin: 20px auto;
+  border-radius: 5px;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: #b84dff;
+  border-radius: 5px;
+  transition: width 0.2s;
+}

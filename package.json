@@ -1,0 +1,16 @@
+{
+  "name": "pack-central-fix",
+  "version": "1.0.0",
+  "main": "main.js",
+"scripts": {
+  "start": "electron .",
+  "build": "electron-packager . PackFix --platform=win32 --arch=x64 --out=dist --overwrite --icon=icon.ico && powershell Compress-Archive -Path dist\\PackFix-win32-x64 -DestinationPath dist\\PackFix-x64.zip -Force"
+},
+  "dependencies": {
+    "adm-zip": "^0.5.10",
+    "electron": "^30.0.0"
+  },
+  "devDependencies": {
+    "electron-packager": "^17.1.2"
+  }
+}
